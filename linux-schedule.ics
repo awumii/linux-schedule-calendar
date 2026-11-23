@@ -20,15 +20,15 @@ SUMMARY:Linux 7.4-rc3
 DTSTART;VALUE=DATE:20261115
 DTSTAMP:20261115T000000Z
 UID:linux-7.4-rc3@awumii
-DESCRIPTION:Linux Kernel 7.4-rc3 was released. This is currently the lates
- t release candidate.
+DESCRIPTION:Linux Kernel 7.4-rc3 was released.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Linux 7.4-rc4
 DTSTART;VALUE=DATE:20261122
 DTSTAMP:20261122T000000Z
 UID:linux-7.4-rc4@awumii
-DESCRIPTION:Linux Kernel 7.4-rc4 will be released.
+DESCRIPTION:Linux Kernel 7.4-rc4 was released. This is currently the lates
+ t release candidate.
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Linux 7.4-rc5
